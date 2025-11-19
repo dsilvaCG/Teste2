@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ZoI+AgN5e8c=",
+  "success": true,
+  "projectFilePath": "D:\\bypass\\AzureDevops\\CheckmarxOne\\TesteCX2\\TesteCX2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\dsilva\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.19.6\\microsoft.visualstudio.azure.containers.tools.targets.1.19.6.nupkg.sha512"
+  ],
+  "logs": []
+}
